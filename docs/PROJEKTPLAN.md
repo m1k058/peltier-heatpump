@@ -42,7 +42,7 @@ Jede Person ist für ihren Bereich verantwortlich. Geholfen wird übergreifend, 
 | Bereich | Verantwortlich | Unterstützt von |
 |---|---|---|
 | Projektsteuerung | Felix, Michał | – |
-| Modellhaus und Hydraulik | Salar | – |
+| Modellhaus und Hydraulik | Salar | Hedi |
 | Elektronik | Hedi | Salar, Michał |
 | Firmware | Michał | Hedi, Jalal, Felix |
 | PC-App | Jalal | Michał, Felix |
@@ -74,7 +74,7 @@ Mechanik und Elektronik sind voraussichtlich früh fertig. Danach helfen Salar u
 
 ## Offene Punkte
 
-1. TODO(Michał): Betreuung und Präsentationstermin bestätigen.
-2. TODO(Michał): Welche Shops akzeptiert die HAW-Beschaffung?
+1. TODO(alle): Betreuung und Präsentationstermin bestätigen.
+2. TODO(alle): Welche Shops akzeptiert die HAW-Beschaffung?
 3. TODO(Felix, Michał): Modelltiefe des WP-Modells auf dem Controller abstimmen.
 4. TODO(alle): Was ist im Labor oder MakerSpace schon vorhanden?

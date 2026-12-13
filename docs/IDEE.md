@@ -2,7 +2,7 @@
 
 Autor: Michał (technische Projektleitung) · Stand: 13.12.2026
 
-Dieses Dokument beschreibt, **was** jeder Bereich erreichen soll, nicht **womit**. Alle genannten Bauteile, Werkzeuge und Zahlen sind **Vorschläge, keine Vorgaben**. Jede Person recherchiert selbst, entscheidet für ihren Bereich und begründet die Wahl in `beschaffung/STUECKLISTE.md`. Zeitplan und Meilensteine stehen in `docs/PROJEKTPLAN.md`, die Teilpläne pro Bereich in `docs/plaene/`.
+Dieses Dokument beschreibt, **was** jeder Bereich erreichen soll. Alle genannten Bauteile, Werkzeuge und Zahlen sind **Vorschläge, keine Vorgaben**. Jede Person recherchiert selbst, entscheidet für ihren Bereich und begründet die Wahl in `beschaffung/STUECKLISTE.md`. Zeitplan und Meilensteine stehen in `docs/PROJEKTPLAN.md`, die Teilpläne pro Bereich in `docs/plaene/`.
 
 ## Gesamtidee
 
@@ -68,7 +68,7 @@ Leitfragen für die Recherche:
 
 ## Elektronik (Hedi)
 
-Ziel: die Peltiers stromgeregelt aus einer sicheren Versorgung betreiben, Pumpe und Lüfter versorgen, Temperaturen, Strom und Spannung messen und einen Überhitzungsschutz bauen, der auch ohne Software abschaltet.
+Ziel: die Peltiers stromgeregelt aus einer sicheren Versorgung betreiben, Pumpe und Lüfter versorgen, Temperaturen, Strom und Spannung messen.
 
 Leitfragen für die Recherche:
 - Welche Versorgung? Wunsch: fertiges Netzteil mit normalem Netzstecker und 12 V Ausgang. Ein privates Labor- oder PC-Netzteil ist nur Notlösung.

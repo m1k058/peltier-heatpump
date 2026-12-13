@@ -4,5 +4,5 @@ MATLAB/Simulink. Bildet eine **reale** Wärmepumpe nach (mit Kältekreis) und wi
 
 ## Regeln
 
-- `.slx`-Dateien lassen sich nicht zusammenführen: pro Modell arbeitet nur eine Person.
+
 - Parameter immer mit Quelle, Einheiten im Variablennamen (`T_room_C`).
