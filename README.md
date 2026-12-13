@@ -1,42 +1,33 @@
 # Modellhaus mit emulierter Wärmepumpe
 
-Bachelorprojekt an der HAW Hamburg (REE). Ein Modellhaus wird mit Peltier-Elementen geheizt und gekühlt. Ein ESP32 regelt sie so, dass sie sich wie eine echte Wärmepumpe verhalten. Eine PC-App bedient und loggt, eine MATLAB/Simulink-Simulation einer realen Wärmepumpe wird mit den Messungen verglichen.
+Bachelorprojekt an der HAW Hamburg (REE). Ein Modellhaus wird mit Peltier-Elementen geheizt und gekühlt. Ein Mikrocontroller regelt sie so, dass sie sich wie eine echte Wärmepumpe verhalten. Eine PC-App bedient und loggt. Parallel wird eine reale Wärmepumpe in MATLAB/Simulink simuliert und später mit den Messungen verglichen.
 
-Status: Planungsphase (Entwurf, Stand 11.12.2026).
+Status: Recherche (Stand 13.12.2026) · Abgabeziel: 01.04.2027
 
-## Was liegt wo?
+## Team und Ordner
 
-| Ordner | Inhalt |
-|---|---|
-| `docs/` | Schnittstellen, Sicherheit, Architektur, Projektplan, Entscheidungen, Protokolle |
-| `mechanik/` | AP A: Modellhaus, CAD-Exporte, Kenngrößen |
-| `leistungsteil/` | AP B: Schaltplan und Layout der Leistungselektronik |
-| `firmware/` | AP C: ESP32-Regelung und Sicherheitslogik |
-| `pc-app/` | AP D: PC-App (Python, PySide6) |
-| `simulation/` | AP F: MATLAB/Simulink-Modelle |
-| `messungen/` | AP E: Messprotokolle, Rohdaten, Auswertung |
-| `bericht/` | AP E: Bericht und Präsentation |
-| `beschaffung/` | Stückliste und Budget (höchstens 50 € pro Person) |
-| `ki/` | Wiederverwendbare Prompts für KI-Chats |
+| Bereich | Ordner | Wer |
+|---|---|---|
+| Projektsteuerung | – | Felix, Michał |
+| Modellhaus und Hydraulik | `mechanik/` | Salar |
+| Elektronik | `elektronik/` | Hedi |
+| Firmware (Mikrocontroller) | `firmware/` | Michał |
+| PC-App und Steuerung | `pc-app/` | Jalal |
+| Simulation (MATLAB/Simulink) | `simulation/` | Felix |
+| Stückliste und Budget | `beschaffung/` | alle |
 
-## Zuerst lesen
+Die Grundidee pro Bereich steht in `docs/IDEE.md`. Sicherheitsregeln stehen in `docs/SICHERHEIT.md`.
 
-1. `docs/PROJEKTPLAN.md`: Phasen, Arbeitspakete, Meilensteine
-2. `docs/ROLLEN.md`: Wer macht was (5 Rollen)
-3. `docs/ARBEITSWEISE.md`: Git-Regeln und Teamrhythmus
-4. `docs/SCHNITTSTELLEN.md` und `docs/SICHERHEIT.md`: Die Dateien, die alle Bereiche verbinden
-5. `docs/KI_NUTZUNG.md`: So nutzt du Claude, ChatGPT oder Gemini mit diesem Repo
+Wöchentliche Besprechung: montags 20:00 Uhr, 30 min. Erledigtes wird im gemeinsamen Protokoll (Google Doc) pro Person notiert.
 
-## KI-Regeln
+## Git in fünf Regeln
 
-Alle KI-Werkzeuge folgen `AGENTS.md`. Das gilt für Claude Code, Codex, Cursor und Copilot automatisch. Für Chats im Browser siehe `docs/KI_NUTZUNG.md`.
+1. Vor dem Arbeiten `git pull`.
+2. Eigener Branch pro Aufgabe: `<ordner>/<kurzbeschreibung>`, z. B. `firmware/sensor-test`.
+3. Commit-Nachricht: `[ordner] Was geändert wurde`.
+4. Nie direkt auf `main` pushen, immer über einen Pull Request.
+5. Nur im eigenen Ordner arbeiten. Dateien über 10 MB und native CAD-Dateien gehören nicht ins Repo.
 
-## Offene Entscheidungen
+## KI-Werkzeuge
 
-Siehe `docs/ENTSCHEIDUNGEN.md`.
-
-## Gemeinsame Links
-
-- Stundenerfassung: TODO
-- Gemeinsame Cloud für große Dateien: TODO
-- Team-Chat: TODO
+Alle KI-Werkzeuge folgen `AGENTS.md`. Wer im Browser chattet (ChatGPT, Gemini, Claude), lädt `AGENTS.md` und `docs/IDEE.md` als Wissen hoch.
