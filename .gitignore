@@ -1,0 +1,13 @@
+# Geheimnisse
+secrets.h
+.env
+# Persönliches
+CLAUDE.local.md
+_lokal/
+# Python
+__pycache__/
+.venv/
+# PlatformIO / MATLAB
+.pio/
+*.asv
+slprj/
